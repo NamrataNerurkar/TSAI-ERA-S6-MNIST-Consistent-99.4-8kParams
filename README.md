@@ -220,6 +220,46 @@ This will automatically train all three models sequentially and display the resu
 - **Model 2 → Model 3**: Added 15% parameters, achieved target accuracy >99.4%
 - **Consistent Performance**: Model 3 achieved 99.4%+ in both original run and rerun
 
+## Receptive Field Analysis
+
+| Model | Layer | Operation | Kernel Size | Padding | Stride | Output Size | Receptive Field |
+|-------|-------|-----------|-------------|---------|--------|-------------|-----------------|
+| **Model 1** | Conv1 | Conv2d | 3x3 | 0 | 1 | 26x26 | 3 |
+| | Conv2 | Conv2d | 3x3 | 0 | 1 | 24x24 | 5 |
+| | Conv3 | Conv2d | 3x3 | 0 | 1 | 22x22 | 7 |
+| | Pool1 | MaxPool2d | 2x2 | 0 | 2 | 11x11 | 14 |
+| | Conv4 | Conv2d | 1x1 | 0 | 1 | 11x11 | 14 |
+| | Conv5 | Conv2d | 3x3 | 0 | 1 | 9x9 | 18 |
+| | Conv6 | Conv2d | 3x3 | 0 | 1 | 7x7 | 22 |
+| | Conv7 | Conv2d | 1x1 | 0 | 1 | 7x7 | 22 |
+| | Conv8 | Conv2d | 7x7 | 0 | 1 | 1x1 | **28** |
+| **Model 2** | Conv1 | Conv2d | 3x3 | 0 | 1 | 26x26 | 3 |
+| | Conv2 | Conv2d | 3x3 | 0 | 1 | 24x24 | 5 |
+| | Conv3 | Conv2d | 3x3 | 0 | 1 | 22x22 | 7 |
+| | Pool1 | MaxPool2d | 2x2 | 0 | 2 | 11x11 | 14 |
+| | Conv4 | Conv2d | 1x1 | 0 | 1 | 11x11 | 14 |
+| | Conv5 | Conv2d | 3x3 | 0 | 1 | 9x9 | 18 |
+| | Conv6 | Conv2d | 3x3 | 0 | 1 | 7x7 | 22 |
+| | Conv7 | Conv2d | 1x1 | 0 | 1 | 7x7 | 22 |
+| | Conv8 | Conv2d | 1x1 | 0 | 1 | 7x7 | 22 |
+| | GAP | AdaptiveAvgPool2d | - | - | - | 1x1 | **28** |
+| **Model 3** | Conv1 | Conv2d | 3x3 | 0 | 1 | 26x26 | 3 |
+| | Conv2 | Conv2d | 3x3 | 0 | 1 | 24x24 | 5 |
+| | Pool1 | MaxPool2d | 2x2 | 0 | 2 | 12x12 | 10 |
+| | Conv3 | Conv2d | 3x3 | 0 | 1 | 10x10 | 14 |
+| | Conv4 | Conv2d | 3x3 | 0 | 1 | 8x8 | 18 |
+| | Conv5 | Conv2d | 3x3 | 0 | 1 | 6x6 | 22 |
+| | Conv6 | Conv2d | 1x1 | 0 | 1 | 6x6 | 22 |
+| | Conv7 | Conv2d | 3x3 | 0 | 1 | 4x4 | 26 |
+| | GAP | AdaptiveAvgPool2d | - | - | - | 1x1 | **28** |
+
+### Receptive Field Summary:
+- **Model 1**: Final RF = 28 (covers full 28x28 input image)
+- **Model 2**: Final RF = 28 (covers full 28x28 input image) 
+- **Model 3**: Final RF = 28 (covers full 28x28 input image)
+
+All three models achieve full image receptive field coverage, ensuring they can see the entire input image for classification decisions.
+
 ## Key Learnings
 
 1. **Batch Normalization** significantly improves learning efficiency and convergence speed
