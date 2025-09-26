@@ -1,0 +1,77 @@
+EPOCH: 0 LR: [0.01]
+
+  0%|          | 0/469 [00:00<?, ?it/s]/usr/local/lib/python3.12/dist-packages/torch/utils/data/dataloader.py:627: UserWarning: This DataLoader will create 4 worker processes in total. Our suggested max number of worker in current system is 2, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  warnings.warn(
+Loss=0.15768714249134064 Batch_id=468 Accuracy=86.26: 100%|██████████| 469/469 [00:29<00:00, 16.02it/s]
+
+Test set: Average loss: 0.1107, Accuracy: 9730/10000 (97.30%)
+
+EPOCH: 1 LR: [0.01]
+Loss=0.03667686507105827 Batch_id=468 Accuracy=97.67: 100%|██████████| 469/469 [00:28<00:00, 16.23it/s]
+
+Test set: Average loss: 0.0521, Accuracy: 9859/10000 (98.59%)
+
+EPOCH: 2 LR: [0.01]
+Loss=0.013053779490292072 Batch_id=468 Accuracy=98.33: 100%|██████████| 469/469 [00:29<00:00, 15.77it/s]
+
+Test set: Average loss: 0.0441, Accuracy: 9886/10000 (98.86%)
+
+EPOCH: 3 LR: [0.01]
+Loss=0.07770156115293503 Batch_id=468 Accuracy=98.54: 100%|██████████| 469/469 [00:28<00:00, 16.21it/s]
+
+Test set: Average loss: 0.0332, Accuracy: 9918/10000 (99.18%)
+
+EPOCH: 4 LR: [0.01]
+Loss=0.10605394840240479 Batch_id=468 Accuracy=98.68: 100%|██████████| 469/469 [00:29<00:00, 15.88it/s]
+
+Test set: Average loss: 0.0370, Accuracy: 9894/10000 (98.94%)
+
+EPOCH: 5 LR: [0.001]
+Loss=0.015451514162123203 Batch_id=468 Accuracy=99.04: 100%|██████████| 469/469 [00:29<00:00, 16.15it/s]
+
+Test set: Average loss: 0.0246, Accuracy: 9934/10000 (99.34%)
+
+EPOCH: 6 LR: [0.001]
+Loss=0.0056763277389109135 Batch_id=468 Accuracy=99.09: 100%|██████████| 469/469 [00:29<00:00, 16.05it/s]
+
+Test set: Average loss: 0.0240, Accuracy: 9938/10000 (99.38%)
+
+EPOCH: 7 LR: [0.001]
+Loss=0.026306316256523132 Batch_id=468 Accuracy=99.12: 100%|██████████| 469/469 [00:29<00:00, 16.08it/s]
+
+Test set: Average loss: 0.0235, Accuracy: 9938/10000 (99.38%)
+
+EPOCH: 8 LR: [0.001]
+Loss=0.006476998329162598 Batch_id=468 Accuracy=99.16: 100%|██████████| 469/469 [00:28<00:00, 16.23it/s]
+
+Test set: Average loss: 0.0235, Accuracy: 9936/10000 (99.36%)
+
+EPOCH: 9 LR: [0.001]
+Loss=0.044900063425302505 Batch_id=468 Accuracy=99.19: 100%|██████████| 469/469 [00:29<00:00, 15.70it/s]
+
+Test set: Average loss: 0.0234, Accuracy: 9940/10000 (99.40%)
+
+EPOCH: 10 LR: [0.0001]
+Loss=0.005301566328853369 Batch_id=468 Accuracy=99.21: 100%|██████████| 469/469 [00:29<00:00, 16.07it/s]
+
+Test set: Average loss: 0.0233, Accuracy: 9941/10000 (99.41%)
+
+EPOCH: 11 LR: [0.0001]
+Loss=0.019470518454909325 Batch_id=468 Accuracy=99.17: 100%|██████████| 469/469 [00:28<00:00, 16.28it/s]
+
+Test set: Average loss: 0.0231, Accuracy: 9940/10000 (99.40%)
+
+EPOCH: 12 LR: [0.0001]
+Loss=0.04094913974404335 Batch_id=468 Accuracy=99.24: 100%|██████████| 469/469 [00:28<00:00, 16.17it/s]
+
+Test set: Average loss: 0.0228, Accuracy: 9942/10000 (99.42%)
+
+EPOCH: 13 LR: [0.0001]
+Loss=0.02243243344128132 Batch_id=468 Accuracy=99.24: 100%|██████████| 469/469 [00:29<00:00, 16.17it/s]
+
+Test set: Average loss: 0.0226, Accuracy: 9941/10000 (99.41%)
+
+EPOCH: 14 LR: [0.0001]
+Loss=0.06945855170488358 Batch_id=468 Accuracy=99.21: 100%|██████████| 469/469 [00:30<00:00, 15.63it/s]
+
+Test set: Average loss: 0.0232, Accuracy: 9939/10000 (99.39%)
